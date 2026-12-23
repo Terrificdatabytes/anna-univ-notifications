@@ -240,7 +240,7 @@ function App(): React.JSX.Element {
         <View style={styles.headerTextContainer}>
           <Text style={styles.headerTitle}>Anna University COE Notifications</Text>
           <Text style={styles.headerSubtitle}>DEVELOPED BY K.S.PRAVEEN CSE THIRD YEAR AURCM MADURAI</Text>
-          <Text style={styles.logoAttribution}>©2026 ALL RIGHTS RESERVED TERRIFICDATABYTES</Text>
+          <Text style={styles.logoAttribution}>©2025-2027 ALL RIGHTS RESERVED TERRIFICDATABYTES</Text>
         </View>
       </View>
       {lastUpdated && (
