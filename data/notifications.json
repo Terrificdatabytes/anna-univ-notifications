@@ -1,6 +1,12 @@
 {
   "notifications": [
     {
+      "id": "910bcc67",
+      "title": "Anna University UG & PG Nov/Dec 2026 theory exams in Chengalpattu district postponed due to the Vandalur local holiday.Click Here",
+      "link": "http://coe.annauniv.edu/aucoe/pdf/2026_nd/nd26_timetable_tiger.pdf",
+      "isNew": true
+    },
+    {
       "id": "b0df12ef",
       "title": "Special Examinations Registration Closed. Timetable will be published soon. Please wait for the announcement in the same website.",
       "link": null,
@@ -49,7 +55,7 @@
       "isNew": true
     }
   ],
-  "lastUpdated": "2027-01-02T09:29:07.694Z",
+  "lastUpdated": "2027-01-02T09:30:07.578Z",
   "lastChecked": "2026-04-07T11:59:05.041Z",
-  "count": 8
+  "count": 9
 }
